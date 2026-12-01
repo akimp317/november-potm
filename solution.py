@@ -1,5 +1,5 @@
 def can_make_total(requests, target):
-    reachable = 1  # Bit 0 is set because choosing nobody gives a total of 0.
+    reachable = 1
     target_bit = 1 << target
     keep_bits = (target_bit << 1) - 1
 
